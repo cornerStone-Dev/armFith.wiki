@@ -8,3 +8,4 @@
 * "leave" keyword to leave the nearest case or loop block
 * "again" keyword to jump to the top of the nearest loop block
 * Think through string interpolation (optional feature)
+* "goto" keyword for jumping to address (useful for interpreters)
