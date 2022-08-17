@@ -9,4 +9,4 @@
 - [ ] "again" keyword to jump to the top of the nearest loop block
 - [x] Think through string interpolation (optional feature)
 - [ ] "goto" keyword for jumping to address (useful for interpreters)
-- [ ] Add compound operators "+=" and friends
+- [x] Add compound operators "+=" and friends
