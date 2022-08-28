@@ -1,8 +1,8 @@
 - [ ] Specification of Modules completed
 - [ ] Modules implemented in the syntax of the language
 - [ ] Word for creating strings in the program data area
-- [ ] Comma ',' operator implemented
-- [ ] Add support for Comma operator modes
+- [x] Comma ',' operator implemented
+- [x] Add support for Comma operator modes
 - [ ] HERE word implemented
 - [ ] Word-> and word<- implemented as goto and label respectively
 - [ ] "leave" keyword to leave the nearest case or loop block
