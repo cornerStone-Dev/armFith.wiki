@@ -1,6 +1,6 @@
 - [ ] Specification of Modules completed
 - [ ] Modules implemented in the syntax of the language
-- [ ] Word for creating strings in the program data area
+- [x] Word for creating strings in the program data area. "create-str"
 - [x] Comma ',' operator implemented
 - [x] Add support for Comma operator modes
 - [ ] HERE word implemented
