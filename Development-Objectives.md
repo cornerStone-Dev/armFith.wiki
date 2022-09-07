@@ -10,3 +10,4 @@
 - [x] Think through string interpolation (optional feature)
 - [ ] "goto" keyword for jumping to address (useful for interpreters)
 - [x] Add compound operators "+=" and friends
+- [ ] Add timer interface that dynamically allows large amounts of timers. 100 microsecond resolution.
