@@ -3,7 +3,7 @@
 - [x] Word for creating strings in the program data area. "create-str"
 - [x] Comma ',' operator implemented
 - [x] Add support for Comma operator modes
-- [ ] HERE word implemented
+- [x] "struct{" block implemented for making data structures in the program data area.
 - [ ] Word-> and word<- implemented as goto and label respectively
 - [ ] "leave" keyword to leave the nearest case or loop block
 - [ ] "again" keyword to jump to the top of the nearest loop block
